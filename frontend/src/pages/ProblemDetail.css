@@ -1,0 +1,277 @@
+.problem-detail {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.problem-detail-header {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 0;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back-link:hover {
+  color: var(--primary-color);
+}
+
+.problem-detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  min-height: calc(100vh - 200px);
+}
+
+.problem-description-panel {
+  padding: 2rem;
+  overflow-y: auto;
+  max-height: calc(100vh - 200px);
+  border-right: 1px solid var(--border-color);
+}
+
+.problem-detail-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.problem-meta {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.problem-section {
+  margin-bottom: 2rem;
+}
+
+.problem-section h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.example-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.example-item {
+  margin-bottom: 0.75rem;
+}
+
+.example-item:last-child {
+  margin-bottom: 0;
+}
+
+.example-item code {
+  display: block;
+  background: var(--bg-tertiary);
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-top: 0.25rem;
+  font-family: 'Fira Code', monospace;
+}
+
+.constraints {
+  background: var(--bg-secondary);
+  padding: 1rem;
+  border-radius: 8px;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.875rem;
+}
+
+.hints-toggle {
+  margin-bottom: 1rem;
+}
+
+.hints-container {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid var(--warning-color);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.hint-item {
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.hint-item:last-child {
+  margin-bottom: 0;
+}
+
+.code-editor-panel {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-secondary);
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  gap: 1rem;
+}
+
+.language-selector {
+  max-width: 200px;
+}
+
+.code-editor {
+  flex: 1;
+  position: relative;
+}
+
+.code-editor textarea {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  padding: 1rem;
+  background: #1e1e1e;
+  border: none;
+  color: #d4d4d4;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+  tab-size: 2;
+}
+
+.code-editor textarea:focus {
+  outline: none;
+}
+
+.result-panel {
+  border-top: 1px solid var(--border-color);
+  padding: 1rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.result-panel.success {
+  background: rgba(16, 185, 129, 0.1);
+  border-top-color: var(--success-color);
+}
+
+.result-panel.error {
+  background: rgba(239, 68, 68, 0.1);
+  border-top-color: var(--danger-color);
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.result-panel.success .result-header {
+  color: var(--success-color);
+}
+
+.result-panel.error .result-header {
+  color: var(--danger-color);
+}
+
+.result-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat span {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.stat strong {
+  color: var(--text-primary);
+  font-size: 1.125rem;
+}
+
+.test-results h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.test-case {
+  background: var(--bg-tertiary);
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-left: 3px solid transparent;
+}
+
+.test-case.passed {
+  border-left-color: var(--success-color);
+}
+
+.test-case.failed {
+  border-left-color: var(--danger-color);
+}
+
+.test-case-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.test-case.passed .test-case-header {
+  color: var(--success-color);
+}
+
+.test-case.failed .test-case-header {
+  color: var(--danger-color);
+}
+
+.test-case-details {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+.test-case-details div {
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 1024px) {
+  .problem-detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .problem-description-panel {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    max-height: none;
+  }
+
+  .code-editor-panel {
+    min-height: 600px;
+  }
+}
